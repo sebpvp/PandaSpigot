@@ -44,3 +44,4 @@ run/
 build/
 
 paperclip.jar
+.console_history
