@@ -1,3 +1,36 @@
+# Dossiers de test Java
+test-java8/
+test-java11/
+test-java17/
+
+# Fichiers de runtime / logs / backups
+logs/
+*.log
+panda.backup
+paperclip.jar
+cache/
+plugins/
+world/
+world_nether/
+world_the_end/
+
+# Fichiers de config serveur (si tu ne veux pas les versionner)
+server.properties
+banned-ips.json
+banned-players.json
+ops.json
+usercache.json
+whitelist.json
+pandaspigot.yml
+paper.yml
+permissions.yml
+help.yml
+commands.yml
+bukkit.yml
+spigot.yml
+eula.txt
+
+
 /.idea/
 /base/mc-dev/
 /PandaSpigot-API/
